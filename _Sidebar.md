@@ -6,4 +6,4 @@
 [WebUploader - 文件上传组件](https://github.com/fex-team/webuploader)<br/>
 [GMU - 轻量级的移动端UI组件库](https://github.com/fex-team/gmu)
 
-![FEX  微信公众账号](http://fex-team.github.io/public/images/erwei.png)
+![FEX 微信公众账号](http://fex-team.github.io/public/images/erwei.png)
