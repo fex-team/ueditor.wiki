@@ -40,7 +40,7 @@ UEditor是由百度web前端研发部开发所见即所得富文本web编辑器�
 
 如果看到了下面这样的编辑器，恭喜你，初次部署成功！
 
-![部署成功](_doc/images/demo.png)
+![部署成功](https://github.com/fex-team/ueditor/blob/dev-1.4.0/_doc/images/demo.png)
 
 ### 自定义的参数
 
